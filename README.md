@@ -1,7 +1,7 @@
 # Venture Circle v2: the proof ring
 
-**Live demo:** https://devgoyal.me/venture-circle/
-(It opens on the Founder view. Use the tabs at the top to switch to Investor and Pilot KPIs.)
+**Live demo:** https://claude.ai/artifact/3Z6VRtMKa3X35NkQ2L7gCT
+(It opens on the Founder view. Use the tabs at the top to switch to Investor and Pilot KPIs. You can also download `index.html` and open it in any browser.)
 
 Hi Aisha, this is my take on where Venture Circle could go next. I kept your mission of connecting early-stage founders with investors and backing them with practical learning. I rebuilt the format around one idea:
 
